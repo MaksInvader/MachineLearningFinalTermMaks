@@ -1,0 +1,9 @@
+./anaconda_projects/
+./FishClassification/.ipynb_checkpoints
+./FraudDetection/.ipynb_checkpoints
+./MusicRegression/.ipynb_checkpoints
+*.csv
+*.h5
+*.pth
+./FishClassification/checkpoints/
+*.pkl
